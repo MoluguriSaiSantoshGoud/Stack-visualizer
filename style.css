@@ -1,0 +1,124 @@
+h1{
+  font-style: italic;
+}
+body {
+  font-family: Arial, sans-serif;
+  padding: 20px;
+}
+
+.controls {
+  margin-bottom: 20px;
+}
+#stack-container {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+      width: 200px;
+  height: 300px;
+
+   
+}
+.stack-element {
+ border: #16c7f3;
+  width: 180px;
+  padding: 10px;
+  margin: 5px auto;
+  background-color: #4caf59;
+  color: white;
+  text-align: center;
+  border-radius: none;
+  transition: all 0.3s ease;
+}
+#message {
+  margin-top: 10px;
+  color: bisque;
+}
+button{
+  
+  border-radius: 3px;
+}
+
+body {
+    margin: 0;
+    height: 100vh;
+    overflow: hidden;
+    background: linear-gradient(-45deg, #16c7f3, #fad0c4, #efdcf1, #f0fbc2);
+    background-size: 400% 400%;
+    animation: gradientBG 12s ease infinite;
+}
+
+@keyframes gradientBG {
+    0% { background-position: 0% 50%; }
+    50% { background-position: 100% 50%; }
+    100% { background-position: 0% 50%; }
+}
+
+
+.float-img {
+    position: absolute;
+    bottom: -150px; /* start below screen */
+    animation: floatUp 10s linear infinite;
+}
+
+@keyframes floatUp {
+    0% { transform: translateY(0); opacity: 0.8; }
+    100% { transform: translateY(-120vh); opacity: 0; }
+}
+h2,h1{
+  text-align: center;
+  text-shadow: #333;
+}
+.error-message {
+    color: #333;
+    font-weight: bold;
+}
+#message {
+    text-align: center;
+    color: black;
+}
+      button {
+      background: linear-gradient(45deg,black,black);
+      border: none;
+      color: white;
+      padding: 15px 30px;
+      font-size: 18px;
+      border-radius: 30px;
+      cursor: pointer;
+      transition: all 0.3s ease;
+      box-shadow: 0 4px 15px rgba(217, 183, 45, 0.2);
+     
+    }
+
+   
+    button :hover {
+      transform: translateY(-5px);
+      box-shadow: 0 8px 20px rgba(219, 14, 14, 0.3);
+    }
+
+  
+    button :active {
+      transform: translateY(0);
+      box-shadow: 0 4px 15px rgba(10, 138, 217, 0.2);
+    }
+
+    /* Color changing animation */
+    @keyframes glow {
+      0% { box-shadow: 0 0 5px #aa3a3a; }
+      50% { box-shadow: 0 0 20px #e5b557; }
+      100% { box-shadow: 0 0 5px #da3d3d; }
+    }
+
+    button {
+      animation: glow 2s infinite alternate;
+    }
+      input {
+    width: 300px;  
+    height: 40px;   
+    font-size: 18px; 
+    padding: 5px 10px; 
+    border-radius: 5px; 
+    font-style: oblique;
+    
+  }
+ 
+  
